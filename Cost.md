@@ -1,5 +1,5 @@
 Cost Analysis of the remote is as follows:
-``PCB: $0.83
+<br>PCB: $0.83
 ``Silicone pad: 0.10-$1.00
 ``Batteries
 ``Battery holder
