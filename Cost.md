@@ -1,4 +1,4 @@
-Cost Analysis of the remote is as follows:
+Cost Analysis of the remote is as follows:<br>
 <br>PCB: $0.83
 <br>Silicone pad: $0.10-$1.00 (for total cost, 0.5 was used)
 <br>Batteries (2 AA): $1 ($20 for a 40 pack)
@@ -9,4 +9,4 @@ Cost Analysis of the remote is as follows:
 <br>Chip (in this case the Arduino): $25
 <br>Wiring: Negligible
 <br>
-<br>Total: minimum $29.31 per remote (neglecting casing setup cost)
+<br>Total: $29.31 per remote (neglecting casing setup cost)
